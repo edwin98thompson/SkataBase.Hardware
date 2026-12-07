@@ -2398,7 +2398,7 @@
 			(uuid "ff148f35-34be-4370-a556-ce5fd89ca326")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "#FLG02")
 					(unit 1)
@@ -2476,7 +2476,7 @@
 			(uuid "6c212386-3d08-4b69-b042-9d533e462e2f")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "#FLG01")
 					(unit 1)
@@ -2555,7 +2555,7 @@
 			(uuid "2ab912c4-c36d-46e7-b437-59cdadd9eac3")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "TP3")
 					(unit 1)
@@ -2634,7 +2634,7 @@
 			(uuid "e0e4ff05-3fd4-44a2-90f5-785b29d8f6b4")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "TP1")
 					(unit 1)
@@ -2716,7 +2716,7 @@
 			(uuid "79cd606c-ce27-4042-b9c8-f8aba0756eae")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "R2")
 					(unit 1)
@@ -2795,7 +2795,7 @@
 			(uuid "a00878c1-25ab-4650-85f6-3f031fc64479")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "TP2")
 					(unit 1)
@@ -2874,7 +2874,7 @@
 			(uuid "fdeb1232-8d78-4f19-850d-6d7cac47535f")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "TP4")
 					(unit 1)
@@ -2956,7 +2956,7 @@
 			(uuid "a7313115-b075-45df-957a-c3b93a14773c")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "C1")
 					(unit 1)
@@ -3072,7 +3072,7 @@
 			(uuid "42f0e0f8-4c12-45e6-9224-9167237f0ddf")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "U1")
 					(unit 1)
@@ -3154,7 +3154,7 @@
 			(uuid "026dc86a-1c48-41c0-9692-298766dba27d")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "R1")
 					(unit 1)
@@ -3237,7 +3237,7 @@
 			(uuid "8f4e89bc-95c3-4f31-a7ae-6351cf058c23")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "SW1")
 					(unit 1)
@@ -3316,7 +3316,7 @@
 			(uuid "3e31f476-e8ec-4e83-93a3-9b6157f43203")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "TP5")
 					(unit 1)
@@ -3420,7 +3420,7 @@
 			(uuid "b5eef1d3-2f6d-4f0b-942e-44de892ad2b2")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "U2")
 					(unit 1)
@@ -3500,7 +3500,7 @@
 			(uuid "903a6434-ee2a-456f-8f9b-fd9a595dd803")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "J2")
 					(unit 1)
@@ -3582,7 +3582,7 @@
 			(uuid "4fe88244-e3b6-4332-a3cd-f82ec961200f")
 		)
 		(instances
-			(project "TestProject0"
+			(project "SkataBase"
 				(path "/ea29e73a-2272-44f9-ac78-d1c7f2ec0db6"
 					(reference "J1")
 					(unit 1)
