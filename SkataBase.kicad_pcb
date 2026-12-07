@@ -1183,7 +1183,7 @@
 				(checksum "073A9D28148DF3CDED20F284F1468159")
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_E-Switch_EG1224_SPDT_Angled.step"
+		(model "kicad-embed://SW_E-Switch_EG1224_SPDT_Angled.step"
 			(hide yes)
 			(offset
 				(xyz 0 0 0)
