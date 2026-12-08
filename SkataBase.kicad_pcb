@@ -3024,6 +3024,17 @@
 			(uuid "a17587eb-3aae-4cbd-aa3e-829b04d2c6cd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/tact-switch-right-angled-1.snapshot.3/Tact Switch 6x6 mm Right Angled fun.stp"
+			(offset
+				(xyz 0 3 4.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
