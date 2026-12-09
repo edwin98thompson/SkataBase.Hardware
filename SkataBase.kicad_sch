@@ -2329,6 +2329,16 @@
 		)
 		(uuid "44143a20-5760-4608-9c95-91b7132caa92")
 	)
+	(label "LED"
+		(at 78.74 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ae110cd-7cb8-449f-ae89-81b3c661cab2")
+	)
 	(label "VBAT"
 		(at 123.19 129.54 0)
 		(effects
